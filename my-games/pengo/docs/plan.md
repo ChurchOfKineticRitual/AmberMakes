@@ -30,5 +30,34 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
   into Pengo's hands).
 - Either on your last life restarts the level, with 1 free life.
 
+## Decided: levels (6)
+1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
+   to play before you set off.
+2. **Ice Floes**: hop from floe to floe. Sometimes a floe cracks a little when
+   you land on it, and you have 3 seconds to jump to another before it breaks
+   and dumps you in the water (lose a life). Most fish of any level, but still
+   not many.
+3. **Tabular Iceberg**: travel all the way across. Belly sliding is key and
+   saves lots of time. Small ice chunks and holes to jump over. The polar bears
+   attack here, and you can escape them.
+4. **Icy Cave**: icicles hang overhead and one falls every few seconds. Dodge
+   them. Getting hit by an icicle loses a life.
+5. **Mountain**: a snowstorm rages as Pengo climbs the wizard's mountain.
+   Mash SHIFT as fast as you can to climb against the storm. Not fast enough
+   and you fall to the bottom of the cliff (with a little parachute) and
+   restart the level.
+6. **Ingredient Collection**: the wizard meets Pengo and agrees to save his
+   home, but asks a favour first: collect 4 ingredients for his dinner, all
+   found in the wizard's garden:
+   - a handful of magical kelp
+   - a phoenix's feather
+   - a strand of mermaid's hair
+   - a bottle of sunshine
+
+**End scene:** Pengo arrives home and the wizard does his magic, restoring
+peace and safety to his home.
+
+Note: ways to lose a life are now water, starving, and icicles.
+
 ## Still open (suggested defaults — not yet agreed)
 See the latest chat for proposals.
