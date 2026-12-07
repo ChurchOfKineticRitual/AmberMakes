@@ -45,7 +45,7 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 5. **Mountain**: a snowstorm rages as Pengo climbs the wizard's mountain.
    Mash SHIFT as fast as you can to climb against the storm. Not fast enough
    and you fall to the bottom of the cliff (with a little parachute) and
-   restart the level.
+   restart the level. This does NOT cost a life.
 6. **Ingredient Collection**: the wizard meets Pengo and agrees to save his
    home, but asks a favour first: collect 4 ingredients for his dinner, all
    found in the wizard's garden:
@@ -53,6 +53,9 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
    - a phoenix's feather
    - a strand of mermaid's hair
    - a bottle of sunshine
+
+   The dinner is just because the wizard is a bit hungry. It has nothing to
+   do with the magic.
 
 **End scene:** Pengo arrives home and the wizard does his magic, restoring
 peace and safety to his home.
