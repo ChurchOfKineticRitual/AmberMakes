@@ -5,7 +5,7 @@
 ## Premise
 Pengo the penguin sets out to find a penguin wizard and convince him to help
 save his home from climate change. Near the end, a surprise treasure hunt to
-collect ingredients for the wizard's potion.
+collect ingredients for the wizard's dinner.
 
 **Tone:** mostly cozy and funny, some epic moments, not very emotional.
 
@@ -21,7 +21,7 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 - Hazards: cracking ice platforms; polar bears that steal fish; dangerous
   mountain climb in a snowstorm. No other major hazards.
 - Collectibles: fish, stored in backpack until eaten. Fish counter in corner.
-  Treasure hunt near the end collects potion ingredients.
+  Treasure hunt near the end collects the wizard's dinner ingredients.
 - Hunger bar in corner, slowly drains. Eat fish to refill.
 
 ## Decided: lives
@@ -29,6 +29,10 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 - Lose a life by falling in water (paddle back up) or starving (a fish pops
   into Pengo's hands).
 - Either on your last life restarts the level, with 1 free life.
+
+## Decided: personalities
+- **Pengo:** playful and brave, but a little bit clumsy.
+- **The wizard:** a real drama king. Sarcastic and hilarious.
 
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
