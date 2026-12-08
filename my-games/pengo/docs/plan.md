@@ -34,6 +34,18 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 - **Pengo:** playful and brave, but a little bit clumsy.
 - **The wizard:** a real drama king. Sarcastic and hilarious.
 
+## Decided: side characters
+- **Baby seal:** occasionally pops her head above the water to say "Hello!!"
+  or "You're doing great!!"
+- **Arctic hare:** works for the wizard.
+- **Mermaid:** gives you a strand of her hair in the treasure hunt. When you go
+  up to her she says: "Hey, you're Pengo, right? You're basically famous BTW,
+  just a heads up...."
+- **Snow leopard and her babies:** give you 2 fish for saving their home.
+- **Pengo's parents:** congratulate and hug Pengo when he gets back home.
+
+Still to decide: the wizard's name.
+
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
    to play before you set off.
