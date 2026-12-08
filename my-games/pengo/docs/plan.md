@@ -41,7 +41,8 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 - **Mermaid:** gives you a strand of her hair in the treasure hunt. When you go
   up to her she says: "Hey, you're Pengo, right? You're basically famous BTW,
   just a heads up...."
-- **Snow leopard and her babies:** give you 2 fish for saving their home.
+- **Snow leopard and her babies:** give you 2 fish for saving their home. The
+  wizard's magic saves their home too, so they thank Pengo at the end.
 - **Pengo's parents:** congratulate and hug Pengo when he gets back home.
 
 **Meeting the wizard (joke):**
