@@ -72,6 +72,10 @@ level 1):
 > Up arrow key or space bar to jump,
 > Shift while walking to belly slide,
 > Shift and up arrow key/space bar to flap-glide,
+> Repeatedly click shift to climb (but you won't need that until later),
+> And finally, click E key to eat.
+>
+> Good luck!
 
 ## Decided: controls
 - Left / right arrows: move
@@ -79,6 +83,7 @@ level 1):
 - Shift while walking: belly slide
 - Shift + up arrow / space: flap-glide
 - Mountain level: mash Shift to climb
+- E: eat a fish
 
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
