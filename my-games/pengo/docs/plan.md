@@ -133,5 +133,19 @@ peace and safety to his home.
 
 Note: ways to lose a life are now water, starving, and icicles.
 
-## Still open (suggested defaults — not yet agreed)
-See the latest chat for proposals.
+## Decided: numbers
+| Thing | Number |
+|---|---|
+| Glide length | 3 seconds, then takes 5 seconds to recharge |
+| Hunger | Full bar drains in 6 minutes |
+| One fish | Fills 25% (1/4) of the hunger bar |
+| Polar bears steal | Half your fish, rounded down (0 fish = no polar bears) |
+| Lives cap | None |
+| Icicles | One falls every 3 seconds, with a little wobble first as a warning |
+
+## Still to do later
+- Exact climate-message lines for the characters.
+- The rest of the sound effects (jump, slide, glide, icicle, bear, climb...).
+- Sprites: Pengo's other poses (walk, jump, slide, glide), the wizard, the
+  polar bears, the side characters, and the levels. Drawn in Pengo's chunky
+  pixel style unless Amber uploads her own.
