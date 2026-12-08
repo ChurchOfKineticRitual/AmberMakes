@@ -86,7 +86,12 @@ Some of it is also shown in the world (e.g. melting ice, rising water).
 - Overall: cozy adventure chiptune.
 - Big moments: more epic and tense music.
 - The wizard gets his own little theme: dramatic, about 5 seconds long.
-- Sound effects: (Amber still writing this list)
+- Sound effects (must-haves):
+  - a cute little munching sound when Pengo eats a fish (DEFINITELY)
+  - a crack when an ice floe cracks
+  - a splash when Pengo falls in the water
+  - a little backpack rustle when a fish goes in or comes out
+  - plus lots more (jump, slide, glide, icicle, bear, climb, etc.)
 
 ## Decided: controls
 - Left / right arrows: move
