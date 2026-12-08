@@ -54,6 +54,32 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 Circle, Keeper Of The Sacred Sesame Seed, Twice-Runner-Up In The Great Glacier
 Baking Contest.
 
+## Decided: narrator
+The narrator does narrator-y things throughout. His opening speech (start of
+level 1):
+
+> Your home is in danger. Your friends and family are dying. Wait, no, don't
+> leave the game! Sorry, NOBODY is dying. Can I restart? Okay, deep breaths.
+> Here we go. Your name is Pengo the Penguin, and you live with your mum and
+> dad in the Arctic. But recently, climate change has been affecting your
+> happy lives - your home is melting. But last night, you remembered
+> something.... The Great Wizard! Your grandparents have told you many stories
+> of him, and now, he might be able to save you! So today, you set off to find
+> him in the snowy mountains of FrostbiteIsnoJoke. Also, this might come in
+> handy:
+>
+> Left and right arrow keys to move,
+> Up arrow key or space bar to jump,
+> Shift while walking to belly slide,
+> Shift and up arrow key/space bar to flap-glide,
+
+## Decided: controls
+- Left / right arrows: move
+- Up arrow or space: jump
+- Shift while walking: belly slide
+- Shift + up arrow / space: flap-glide
+- Mountain level: mash Shift to climb
+
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
    to play before you set off.
