@@ -79,6 +79,7 @@ level 1):
 
 ## Decided: climate message
 A mix of both, but mainly shown through speech (narrator and characters).
+Exact lines: to write later.
 Some of it is also shown in the world (e.g. melting ice, rising water).
 
 ## Decided: controls
