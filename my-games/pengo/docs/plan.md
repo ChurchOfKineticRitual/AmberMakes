@@ -46,7 +46,7 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 
 **Meeting the wizard (joke):**
 > Pengo: "You see, Mr Wizard, my home is in danger."
-> Wizard: "Wizard? Oh please, call me (reeeeeeaaaaaally long name)."
+> Wizard: "Wizard? Oh please, call me Lord Bartholomew Frosttoes Von Flappercus the 102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic Circle, Keeper Of The Sacred Sesame Seed, Twice-Runner-Up In The Great Glacier Baking Contest."
 
 **The wizard's full name:** Lord Bartholomew Frosttoes Von Flappercus the
 102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic
