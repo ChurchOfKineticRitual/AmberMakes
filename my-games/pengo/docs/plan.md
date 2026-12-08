@@ -82,6 +82,12 @@ A mix of both, but mainly shown through speech (narrator and characters).
 Exact lines: to write later.
 Some of it is also shown in the world (e.g. melting ice, rising water).
 
+## Decided: music and sound
+- Overall: cozy adventure chiptune.
+- Big moments: more epic and tense music.
+- The wizard gets his own little theme: dramatic, about 5 seconds long.
+- Sound effects: (Amber still writing this list)
+
 ## Decided: controls
 - Left / right arrows: move
 - Up arrow or space: jump
