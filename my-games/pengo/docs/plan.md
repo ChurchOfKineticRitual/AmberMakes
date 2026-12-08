@@ -48,7 +48,10 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 > Pengo: "You see, Mr Wizard, my home is in danger."
 > Wizard: "Wizard? Oh please, call me (reeeeeeaaaaaally long name)."
 
-Still to decide: the wizard's reeeeally long name.
+**The wizard's full name:** Lord Bartholomew Frosttoes Von Flappercus the
+102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic
+Circle, Keeper Of The Sacred Sesame Seed, Twice-Runner-Up In The Great Glacier
+Baking Contest.
 
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
