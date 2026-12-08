@@ -77,6 +77,10 @@ level 1):
 >
 > Good luck!
 
+## Decided: climate message
+A mix of both, but mainly shown through speech (narrator and characters).
+Some of it is also shown in the world (e.g. melting ice, rising water).
+
 ## Decided: controls
 - Left / right arrows: move
 - Up arrow or space: jump
