@@ -44,7 +44,11 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
 - **Snow leopard and her babies:** give you 2 fish for saving their home.
 - **Pengo's parents:** congratulate and hug Pengo when he gets back home.
 
-Still to decide: the wizard's name.
+**Meeting the wizard (joke):**
+> Pengo: "You see, Mr Wizard, my home is in danger."
+> Wizard: "Wizard? Oh please, call me (reeeeeeaaaaaally long name)."
+
+Still to decide: the wizard's reeeeally long name.
 
 ## Decided: levels (6)
 1. **Frozen Shore**: Pengo's home. A narrator explains the situation and how
