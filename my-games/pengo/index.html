@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pengo</title>
+    <meta name="claude:search" content="Pengo is a cozy, funny pixel-art platformer about a penguin with a backpack who travels across ice floes, a giant iceberg, an icy cave and a snowy mountain to find a dramatic wizard who can save his melting home. Play with the keyboard: walk, jump, belly slide, flap-glide and eat fish to stay fed.">
     <style>
         * { margin: 0; padding: 0; }
         body {
@@ -13,11 +14,17 @@
             align-items: center;
             min-height: 100vh;
             overflow: hidden;
+            flex-direction: column;
+            gap: 8px;
         }
+        .hint { color: #9fd3ff; font: 14px monospace; margin-top: 6px; }
+        #game { width: 100vw; height: calc(100vh - 34px); }
         canvas { display: block; }
     </style>
 </head>
 <body>
+    <p class="hint">Click the game first, then use the keyboard. SPACE to start.</p>
+    <div id="game"></div>
     <script src="https://cdn.jsdelivr.net/npm/phaser@4.1.0/dist/phaser.min.js"></script>
     <script>
         // Local fallback if CDN fails

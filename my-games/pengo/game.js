@@ -143,6 +143,8 @@ const config = {
     width: 800,
     height: 600,
     backgroundColor: '#1a1a2e',
+    parent: 'game',
+    scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },   // shrinks to fit small windows
     physics: {
         default: 'arcade',
         arcade: { gravity: { y: SETTINGS.gravity }, debug: false }
