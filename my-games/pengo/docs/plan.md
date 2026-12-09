@@ -1,6 +1,7 @@
 # Pengo — Game Plan
 
-**Status: PLANNING ONLY. Do not build until Amber says "walnut".**
+**Status: Amber said "walnut". First playable version built: all 6 levels +
+ending, coloured shapes + Pengo's standing sprite, chiptune made in code.**
 
 ## Premise
 Pengo the penguin sets out to find a penguin wizard and convince him to help
