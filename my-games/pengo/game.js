@@ -206,6 +206,8 @@ function create() {
         enter: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.ENTER),
         r: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.R)
     };
+    pressed = {};
+    this.input.keyboard.on('keydown', ev => { if (!ev.repeat) pressed[ev.code] = true; });
 
     platforms = this.physics.add.staticGroup();
     if (!state.snap) state.snap = { fish: state.fish, hunger: state.hunger };
@@ -292,13 +294,18 @@ function update(time, delta) {
     updateHud();
 }
 
+// Key presses are caught as they happen, so even very quick taps
+// (like mashing SHIFT on the mountain) are never missed
+let pressed = {};
+
 function readTaps() {
-    const JD = Phaser.Input.Keyboard.JustDown;
-    // Check every key every frame so no stale presses build up
-    return {
-        up: JD(cursors.up), space: JD(cursors.space), shift: JD(cursors.shift),
-        e: JD(keys.e), enter: JD(keys.enter), r: JD(keys.r)
+    const tap = {
+        up: !!pressed.ArrowUp, space: !!pressed.Space,
+        shift: !!(pressed.ShiftLeft || pressed.ShiftRight),
+        e: !!pressed.KeyE, enter: !!(pressed.Enter || pressed.NumpadEnter), r: !!pressed.KeyR
     };
+    pressed = {};
+    return tap;
 }
 
 // ===== PENGO =====
