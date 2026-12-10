@@ -307,7 +307,7 @@ function readTaps() {
         up: !!pressed.ArrowUp, space: !!pressed.Space,
         shift: !!(pressed.ShiftLeft || pressed.ShiftRight),
         e: !!pressed.KeyE, enter: !!(pressed.Enter || pressed.NumpadEnter), r: !!pressed.KeyR,
-        esc: !!pressed.Escape, n: !!pressed.KeyN
+        esc: !!pressed.KeyP, n: !!pressed.KeyN
     };
     pressed = {};
     return tap;
@@ -480,7 +480,7 @@ function goTo() {
     scene.time.delayedCall(450, () => scene.scene.restart());
 }
 
-// ===== PAUSE MENU (ESC) =====
+// ===== PAUSE MENU (P) =====
 function openPause() {
     scene.physics.pause();
     const fix = o => o.setScrollFactor(0).setDepth(2000);
@@ -489,7 +489,7 @@ function openPause() {
         fix(scene.add.rectangle(400, 300, 800, 600, 0x0d1b2a, 0.75)),
         fix(scene.add.text(400, 210, 'PAUSED', { ...st, fontSize: '44px', color: '#ffe066' }).setOrigin(0.5)),
         fix(scene.add.text(400, 320,
-            'R   restart this level\nN   start the whole game again\nESC keep playing', { ...st, fontSize: '20px', lineSpacing: 10 }).setOrigin(0.5))
+            'R   restart this level\nN   start the whole game again\nP   keep playing', { ...st, fontSize: '20px', lineSpacing: 10 }).setOrigin(0.5))
     ];
 }
 
