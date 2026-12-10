@@ -175,7 +175,7 @@ let solids, pickups, floes, bears, icicles, triggers, sealSpots;
 let worldW, waterY, hasWater, endX, levelMode, leaving;
 let facing, slideMomentum, gliding, glideLeft, glideLocked, waitJumpRelease;
 let busy, invuln, lastSafe, dlg, hud, music, climb, garden, ending;
-let icicleTimer, sealTimer, chaseActive, snowFlakes;
+let icicleTimer, sealTimer, chaseActive, snowFlakes, pauseMenu;
 
 const LEVELS = {
     1: { name: 'Frozen Shore', bg: '#3f78b5', music: 'cozy', seal: true, build: buildShore, intro: () => WORDS.intro },
@@ -212,7 +212,7 @@ function create() {
     this.input.keyboard.on('keydown', ev => { if (!ev.repeat) pressed[ev.code] = true; });
 
     platforms = this.physics.add.staticGroup();
-    if (!state.snap) state.snap = { fish: state.fish, hunger: state.hunger };
+    if (!state.snap) state.snap = { fish: state.fish, hunger: state.hunger, lives: state.lives };
 
     L.build(this);
     if (L.seal) computeSealSpots();
@@ -230,7 +230,7 @@ function resetLevelVars() {
     glideLeft = SETTINGS.glideSeconds; glideLocked = false; waitJumpRelease = false;
     busy = false; invuln = 0; lastSafe = { x: 100, y: 400 }; dlg = null; hud = null;
     music = null; climb = null; garden = null; ending = null;
-    icicleTimer = 0; sealTimer = 8; chaseActive = false; snowFlakes = [];
+    icicleTimer = 0; sealTimer = 8; chaseActive = false; snowFlakes = []; pauseMenu = null;
 }
 
 function startLevelText(L) {
@@ -262,6 +262,8 @@ function update(time, delta) {
     tickMusic();
     const tap = readTaps();
 
+    if (pauseMenu) { updatePause(tap); return; }
+    if (tap.esc && !leaving && levelMode !== 'done') { openPause(); return; }
     if (dlg) { updateDialogue(dt, tap); updateHud(); return; }
     if (levelMode === 'done') { if (tap.r) playAgain(); return; }
     if (busy || leaving || levelMode === 'cutscene') { updateHud(); return; }
@@ -304,7 +306,8 @@ function readTaps() {
     const tap = {
         up: !!pressed.ArrowUp, space: !!pressed.Space,
         shift: !!(pressed.ShiftLeft || pressed.ShiftRight),
-        e: !!pressed.KeyE, enter: !!(pressed.Enter || pressed.NumpadEnter), r: !!pressed.KeyR
+        e: !!pressed.KeyE, enter: !!(pressed.Enter || pressed.NumpadEnter), r: !!pressed.KeyR,
+        esc: !!pressed.Escape, n: !!pressed.KeyN
     };
     pressed = {};
     return tap;
@@ -466,7 +469,7 @@ function nextLevel() {
     state.level++;
     state.lives += SETTINGS.livesPerNewLevel;
     if (SETTINGS.livesCap > 0) state.lives = Math.min(state.lives, SETTINGS.livesCap);
-    state.snap = { fish: state.fish, hunger: state.hunger };
+    state.snap = { fish: state.fish, hunger: state.hunger, lives: state.lives };
     state.isNewLevel = true;
     goTo();
 }
@@ -475,6 +478,39 @@ function goTo() {
     leaving = true;
     scene.cameras.main.fadeOut(400);
     scene.time.delayedCall(450, () => scene.scene.restart());
+}
+
+// ===== PAUSE MENU (ESC) =====
+function openPause() {
+    scene.physics.pause();
+    const fix = o => o.setScrollFactor(0).setDepth(2000);
+    const st = { fontFamily: 'monospace', color: '#ffffff', align: 'center', stroke: '#0d1b2a', strokeThickness: 5 };
+    pauseMenu = [
+        fix(scene.add.rectangle(400, 300, 800, 600, 0x0d1b2a, 0.75)),
+        fix(scene.add.text(400, 210, 'PAUSED', { ...st, fontSize: '44px', color: '#ffe066' }).setOrigin(0.5)),
+        fix(scene.add.text(400, 320,
+            'R   restart this level\nN   start the whole game again\nESC keep playing', { ...st, fontSize: '20px', lineSpacing: 10 }).setOrigin(0.5))
+    ];
+}
+
+function updatePause(tap) {
+    if (tap.r) { closePause(); restartThisLevel(); }
+    else if (tap.n) { closePause(); playAgain(); }
+    else if (tap.esc) { closePause(); if (!dlg && !busy) scene.physics.resume(); }
+}
+
+function closePause() {
+    pauseMenu.forEach(o => o.destroy());
+    pauseMenu = null;
+}
+
+function restartThisLevel() {
+    state.fish = state.snap.fish;
+    state.hunger = state.snap.hunger;
+    state.lives = state.snap.lives || state.lives;
+    state.restartReason = null;
+    state.isNewLevel = false;
+    goTo();
 }
 
 function playAgain() {
