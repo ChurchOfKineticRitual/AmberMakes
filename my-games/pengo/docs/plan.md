@@ -46,9 +46,19 @@ chunky pixel style. Still to draw: walk, jump, slide, glide.
   wizard's magic saves their home too, so they thank Pengo at the end.
 - **Pengo's parents:** congratulate and hug Pengo when he gets back home.
 
-**Meeting the wizard (joke):**
-> Pengo: "You see, Mr Wizard, my home is in danger."
-> Wizard: "Wizard? Oh please, call me Lord Bartholomew Frosttoes Von Flappercus the 102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic Circle, Keeper Of The Sacred Sesame Seed, Twice-Runner-Up In The Great Glacier Baking Contest."
+**Meeting the wizard (final script):**
+> Pengo: "Wow, it's really you!!"
+> Wizard: "Yes, yes. And why have you come to me?"
+> Pengo: "Well, you see, Mr Wizard-"
+> Wizard: "Wizard? Oh please, call me (full name below)."
+> Pengo: "Umm, can I just call you Barry?"
+> Barry: ".... fine."
+> Pengo: "My home is in danger. Can you help?"
+> Barry: "Of course I can help! I'm a wizard, for God's sake. But first, a favour. I'm peckish. Ha, get it? Like, 'peck', cause we're birds? ...Never mind."
+> Barry: "Get me 4 ingredients for my dinner. Don't judge me: a handful of magical kelp, a phoenix feather, a strand of mermaid's hair, and a bottle of sunshine. They're all in my garden."
+> Pengo: "See you in a sec, Barry!"
+
+After this, the wizard goes by **Barry**.
 
 **The wizard's full name:** Lord Bartholomew Frosttoes Von Flappercus the
 102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic

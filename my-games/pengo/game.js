@@ -77,12 +77,16 @@ const WORDS = {
     ],
     wizardMeet: [
         ['Narrator', 'At the top of the mountain, Pengo finds... a garden? With a tower in it. And a very dramatic-looking penguin.'],
-        ['Pengo', 'You see, Mr Wizard, my home is in danger.'],
+        ['Pengo', "Wow, it's really you!!"],
+        ['Wizard', 'Yes, yes. And why have you come to me?'],
+        ['Pengo', 'Well, you see, Mr Wizard-'],
         ['Wizard', 'Wizard? Oh please, call me Lord Bartholomew Frosttoes Von Flappercus the 102nd, Supreme Sorcerer of Snow, Number 1 Icecream Obsessive In The Arctic Circle, Keeper Of The Sacred Sesame Seed, Twice-Runner-Up In The Great Glacier Baking Contest.', 'wizardTheme'],
-        ['Pengo', '...Okay. Lord Bartholomew. My home is melting. Can you help?'],
-        ['Lord Bartholomew', "Can I help? CAN I HELP?! Darling, I am the GREATEST wizard in the Arctic Circle. Of course I'll save your home."],
-        ['Lord Bartholomew', "But first, a teeny tiny favour. I'm peckish. Fetch me four ingredients for my dinner: a handful of magical kelp, a phoenix's feather, a strand of mermaid's hair, and a bottle of sunshine."],
-        ['Lord Bartholomew', "They're all in my garden. Chop chop!"],
+        ['Pengo', 'Umm, can I just call you Barry?'],
+        ['Barry', '.... fine.'],
+        ['Pengo', 'My home is in danger. Can you help?'],
+        ['Barry', "Of course I can help! I'm a wizard, for God's sake. But first, a favour. I'm peckish. Ha, get it? Like, 'peck', cause we're birds? ...Never mind."],
+        ['Barry', "Get me 4 ingredients for my dinner. Don't judge me: a handful of magical kelp, a phoenix feather, a strand of mermaid's hair, and a bottle of sunshine. They're all in my garden."],
+        ['Pengo', 'See you in a sec, Barry!'],
         ['Arctic Hare', "I work for His Lordship. The garden's that way. Good luck... he's been like this ALL week."]
     ],
     mermaid: [
@@ -91,14 +95,14 @@ const WORDS = {
         ['Mermaid', 'Ew. But okay. Anything for a celebrity.']
     ],
     wizardDone: [
-        ['Lord Bartholomew', 'Kelp! Feather! Hair! Sunshine! Oh, you magnificent little penguin. Dinner is SERVED.'],
-        ['Lord Bartholomew', 'Now. A deal is a deal. Let us go and save your home... DRAMATICALLY.']
+        ['Barry', 'Kelp! Feather! Hair! Sunshine! Oh, you magnificent little penguin. Dinner is SERVED.'],
+        ['Barry', 'Now. A deal is a deal. Let us go and save your home... DRAMATICALLY.']
     ],
     ending1: [
         ['Narrator', 'And so, Pengo returned home. With a wizard. Who insisted on making an entrance.']
     ],
     ending2: [
-        ['Lord Bartholomew', 'Stand back! Behold the magnificence of... ME! ...And also the magic.', 'wizardTheme']
+        ['Barry', 'Stand back! Behold the magnificence of... ME! ...And also the magic.', 'wizardTheme']
     ],
     ending3: [
         ['Narrator', 'The water went down. The ice grew back, thick and strong. Pengo\'s home was safe!'],
@@ -123,7 +127,7 @@ const WORDS = {
 
 const SPEAKER_COLOURS = {
     'Narrator': '#ffd166', 'Pengo': '#8ecbff', 'Wizard': '#c9a6ff',
-    'Lord Bartholomew': '#c9a6ff', 'Mum': '#ffb3c7', 'Dad': '#9fe0ff',
+    'Lord Bartholomew': '#c9a6ff', 'Barry': '#c9a6ff', 'Mum': '#ffb3c7', 'Dad': '#9fe0ff',
     'Arctic Hare': '#e8e8e8', 'Mermaid': '#7cf0d0', 'Snow Leopard': '#ffe6a8'
 };
 
@@ -1067,7 +1071,7 @@ function buildGarden() {
     addBlock(2000, 390, 110, 16, 0x8a6dd8, 0xc9a6ff);
     addBlock(2180, 310, 110, 16, 0x8a6dd8, 0xc9a6ff);
     addBlock(2360, 230, 110, 16, 0x8a6dd8, 0xc9a6ff);
-    addIngredient(2415, 195, 'feather', "a phoenix's feather");
+    addIngredient(2415, 195, 'feather', "a phoenix feather");
 
     // Greenhouse with the bottle of sunshine on top
     addBlock(2650, 360, 160, 110, COL.glass, 0xe6f6ff, 0.55);
