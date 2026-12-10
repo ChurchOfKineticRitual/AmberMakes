@@ -69,7 +69,8 @@ const WORDS = {
         ['Narrator', 'Also, there may or may not be polar bears. (There are polar bears.)']
     ],
     cave: [
-        ['Narrator', 'The Icy Cave. Look up. No, really, look UP. Those icicles drop every few seconds. Watch for the wobble!']
+        ['Narrator', 'Oh, god, cave? Really? Yikes, looks like Amber really hates us, huh?'],
+        ['Narrator', "OKAY, I'M OUT. Just watch for the wobble before the fall, K? See ya!!", 'icicleDrop']
     ],
     mountain: [
         ['Narrator', "The wizard's mountain. In a snowstorm. Of course it is."],
@@ -899,6 +900,22 @@ function updateIcicles(dt) {
     });
 }
 
+// An icicle drops right in front of Pengo while the narrator is talking (harmless)
+function dropIcicleForShow() {
+    const ic = icicles.find(i => i.state === 'hang' && i.img.x > player.x + 60);
+    if (!ic) return;
+    ic.state = 'show';
+    const floor = groundTopAt(ic.img.x, 100);
+    scene.tweens.add({
+        targets: ic.img, angle: 10, duration: 50, yoyo: true, repeat: 5,
+        onComplete: () => scene.tweens.add({
+            targets: ic.img, y: floor - 44, duration: 350, ease: 'Quad.easeIn',
+            onComplete: () => { shatter(ic); scene.cameras.main.shake(150, 0.006); }
+        })
+    });
+    sfx('tinkle');
+}
+
 function shatter(ic) {
     ic.state = 'gone';
     sfx('shatter');
@@ -1271,6 +1288,7 @@ function showLine() {
     dlg.shown = 0;
     dlg.body.setText('');
     if (ln.fx === 'wizardTheme') playWizardTheme();
+    if (ln.fx === 'icicleDrop') dropIcicleForShow();
 }
 
 function updateDialogue(dt, tap) {
